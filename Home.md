@@ -1,4 +1,5 @@
 **Welcome to the AdvancedTech wiki**! <br>
+![standard](https://github.com/PranavVerma-droid/AdvancedTech/assets/73458565/f9e6de54-98e4-4d7d-8476-c20623e1afbf) <br>
 This Holds All of the Important Documentation for the Plugin.
 
 # Installation
