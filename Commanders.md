@@ -1,4 +1,3 @@
-# Commanders
 This Page Contains the Different Commanders For the Addon.
 ## Command Hub
 The **Command Hub** is the Main Block of This Addon.<br><br>
