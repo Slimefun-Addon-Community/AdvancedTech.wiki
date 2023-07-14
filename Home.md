@@ -18,18 +18,18 @@ Download it [Here](https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimef
 
 ## Versions & Support
 
-| Minecraft Version  | Slimefun Version | Supported          |
-|--------------------|------------------|--------------------|
-| 1.20.1             | latest           | :white_check_mark: |
-| 1.20               | DEV 1083         | :white_check_mark: |
-| 1.19.4             | DEV 1083         | :white_check_mark: |
-| 1.19.3             | DEV 1083         | Untested           |
-| 1.19.2             | DEV 1083         | Untested           |
-| 1.19.1             | DEV 1083         | Untested           |
-| 1.19               | DEV 1083         | Untested           |
-| Any Older Versions | -                | Not Supported      |
+| Minecraft Version  | Supported |
+|--------------------|---- |
+| 1.20.1             | ✔  |
+| 1.20               |  ✔ |
+| 1.19.4             |  ✔ |
+| 1.19.3             | ❌ |
+| 1.19.2             | ❌ |
+| 1.19.1             | ❌ |
+| 1.19               | ❌ |
+| Any Older Versions | ❌ |
 
-Any Older Versions Than 1.19 might work, but, we will not provide any support for them yet.
+Any Older Versions Than 1.19.4 might work, but, we will not provide any support for them yet.
 
 For Support on Any Other Versions, Join Our [Discord Server](https://discord.gg/yGKvYWAswD) or Contact Me on [My Email](pranav@verma.net.in)
 
