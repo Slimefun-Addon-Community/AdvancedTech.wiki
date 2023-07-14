@@ -35,6 +35,6 @@ For Support on Any Other Versions, Join Our [Discord Server](https://discord.gg/
 Official Slimefun Discord Server: [https://discord.gg/slimefun](https://discord.gg/slimefun)
 
 # Contributing
-To Contribute to the Project, please read the [Contributing Guidelines](CONTRIBUTING.md)
+To Contribute to the Project, please read the [Contributing Guidelines](https://github.com/PranavVerma-droid/AdvancedTech/blob/dev/CONTRIBUTING.md)
 
 
