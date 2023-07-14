@@ -12,6 +12,6 @@ This Will Allow you to Mine a **4 x 4 Area**, at once.
 ![image](https://github.com/PranavVerma-droid/AdvancedTech/assets/73458565/2ae538a8-63a9-4bc6-ae22-ff4097d80fae) <br>
 This Will Allow you to Mine a **5 x 5 Area**, at once.
 
-## Basic Handheld Power Digger
+## Carbonado Handheld Power Digger
 ![image](https://github.com/PranavVerma-droid/AdvancedTech/assets/73458565/d60be476-d06b-4490-92d9-59eb62f27b3e) <br>
 This Will Allow you to Mine a **7 x 7** Area, at once.
