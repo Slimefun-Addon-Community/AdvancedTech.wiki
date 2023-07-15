@@ -3,7 +3,7 @@ This Page Contains the Different Commanders For the Addon.
 The **Command Hub** is the Main Block of This Addon.<br><br>
 ![image](https://github.com/PranavVerma-droid/AdvancedTech/assets/73458565/3633fef3-96e7-4d51-8ba5-0b00c24d26aa)
 
-The Command Block Requires The [Command Engine] to Function Properly. <br><br>
+The Command Block Requires The [Command Engine](https://github.com/PranavVerma-droid/AdvancedTech/wiki/Commanders#command-engine) to Function Properly. <br><br>
 It can Detect Nearby Machines from this Plugin, and, add it to its GUI. <br><br>
 ![image](https://github.com/PranavVerma-droid/AdvancedTech/assets/73458565/4e52bac7-4c30-416f-9ebf-13be2b97b7bc)
 
