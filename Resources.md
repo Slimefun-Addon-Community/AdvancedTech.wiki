@@ -12,8 +12,8 @@ You Need a **Hazmat Suit** to Properly Handle it.
 
 # Fire Cake
 ![image](https://github.com/PranavVerma-droid/AdvancedTech/assets/73458565/c35d32fd-c767-4fb3-81c5-454767b05968) <br>
-Nothing Special, just, a Fire Cake!
-The Framed Uranium is **HIGH** in Radioactivity.
+Nothing Special, just, a Fire Cake! <br>
+The Fire Cake is **HIGH** in Radioactivity.
 
 
 
