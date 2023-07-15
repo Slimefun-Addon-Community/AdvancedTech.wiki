@@ -10,7 +10,7 @@ To Install the Plugin, Please Head Over To The **Builds Page**: <br>
 **Download Latest**: [Here](https://thebusybiscuit.github.io/builds/PranavVerma-droid/AdvancedTech/dev/) <br>
 **Download Stable**: [Here](https://thebusybiscuit.github.io/builds/PranavVerma-droid/AdvancedTech/stable/)
 
-You can also Download the STABLE builds on [Modrinth].
+You can also Download the STABLE builds on [Modrinth](https://modrinth.com/plugin/advancedtech-slimefun).
 
 ## Dependencies
 This Addon Needs the Slimefun4 Plugin.
